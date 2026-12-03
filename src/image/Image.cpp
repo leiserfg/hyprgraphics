@@ -139,6 +139,7 @@ Hyprgraphics::CImage::CImage(const std::string& path, const Vector2D& size) : fi
         case IMAGE_FORMAT_JPEG: CAIROSURFACE = JPEG::createSurfaceFromJPEG(path); break;
         case IMAGE_FORMAT_SVG: CAIROSURFACE = SVG::createSurfaceFromSVG(path, size); break;
         case IMAGE_FORMAT_WEBP: CAIROSURFACE = WEBP::createSurfaceFromWEBP(path); break;
+        case IMAGE_FORMAT_GIF: lastError = "gif loading is not implemented"; return;
         default: lastError = "internal error"; return;
     }
 
